@@ -1,16 +1,15 @@
 /* Proteastar home: plain CSS, no dependencies, relative paths only. */
+/* Dark navy palette is the default for everyone, whatever the device setting. */
 :root{
-  --cream:#FBF5E9; --linen:#F3EADA; --card:#FFFFFF;
-  --ink:#25243A; --ink-soft:#44425A;
-  --indigo:#2F3F7A; --indigo-deep:#1F2B5C; --sky:#DCE6F5;
-  --amber:#F2A93B; --amber-soft:#FBE3B5; --amber-deep:#8A4306;
-  --line:#CFC3AB;
+  color-scheme:dark;
+  --cream:#16162A; --linen:#22223A; --card:#1E1E34;
+  --ink:#F3EEE3; --ink-soft:#CFCADF;
+  --indigo:#AFC0F5; --indigo-deep:#C9D6FF; --sky:#2A3358;
+  --amber:#F2A93B; --amber-soft:#3A2E1A; --amber-deep:#FFC56B;
+  --line:#3C3C5A;
   --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,"Times New Roman",serif;
   --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --radius:22px; --max:1080px;
-}
-@media (prefers-color-scheme: dark){
-  :root{--cream:#16162A; --linen:#22223A; --card:#1E1E34; --ink:#F3EEE3; --ink-soft:#CFCADF; --indigo-deep:#C9D6FF; --indigo:#AFC0F5; --sky:#2A3358; --amber-soft:#3A2E1A; --amber-deep:#FFC56B; --line:#3C3C5A}
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
@@ -41,5 +40,4 @@ h1{font-size:clamp(2rem,4.6vw,3rem);letter-spacing:-.01em}
 .go a{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 20px;border:2px solid var(--indigo-deep);border-radius:999px;text-decoration:none}
 .go a:hover{background:var(--sky);color:var(--indigo-deep)}
 .go .addr{display:block;font-weight:400;font-size:.88rem;color:var(--ink-soft);margin-top:6px}
-footer{border-top:1px solid var(--line);padding:28px 0 48px;font-size:.95rem;color:var(--ink-soft)}
 @media (prefers-reduced-motion: no-preference){.go a{transition:background .2s ease}}

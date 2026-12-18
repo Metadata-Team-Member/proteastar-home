@@ -8,5 +8,3 @@ No public web page can be made completely impossible to scrape or copy. The meas
 - SSL is Full (strict). Bot Fight Mode is on and known AI crawlers are blocked at Cloudflare.
 - `robots.txt` welcomes search engines and asks known AI crawlers not to collect the site. It is voluntary.
 - `<meta name="robots" content="noai, noimageai">` asks AI services not to train on the page.
-
-Please report a security problem through [GitHub issues](https://github.com/Metadata-Team-Member/proteastar-home/issues). Do not include personal information in an issue.
